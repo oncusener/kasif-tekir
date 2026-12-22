@@ -92,6 +92,16 @@ header nav a{color:var(--murekkep);text-decoration:none}
 .kartlar p{margin:0;font-size:15px;color:var(--soluk)}
 .kartlar>div:first-child{border:2px solid var(--kirmizi)}
 
+/* posterler */
+.posterler{padding-block:64px 8px}
+.posterler h2{font-size:clamp(28px,4vw,40px);margin:8px 0 10px}
+.posterler>p{margin:0 0 28px;color:var(--soluk);max-width:60ch}
+.poster-izgara{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.poster-izgara figure{margin:0;min-width:0}
+.poster-izgara img{width:100%;height:auto;border-radius:14px;border:1px solid var(--cizgi);box-shadow:0 14px 40px -22px rgba(29,42,68,.6)}
+.poster-izgara h3{font-size:21px;margin:16px 0 4px}
+.poster-izgara figcaption p{margin:0 0 14px;font-size:15px;color:var(--soluk)}
+
 /* bilgi */
 .bilgi{padding-block:56px}
 .bilgi .izgara{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
@@ -113,12 +123,13 @@ footer .sar{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
  header nav{display:none}
 }
 @media (max-width:820px){.galeri{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.poster-izgara{grid-template-columns:1fr}}
 @media (max-width:440px){.galeri{grid-template-columns:1fr}}
 </style></head><body>
 
 <header><div class="sar">
  <a class="logo" href="#"><img src="ikon.png" alt="" width="40" height="40">Kâşif Tekir</a>
- <nav><a href="#donemler">Dönemler</a><a href="#osmanli">Osmanlı Gezisi</a><a href="#neden">Neden?</a><a href="#veliler">Veliler</a><a href="#destek">Destek</a></nav>
+ <nav><a href="#donemler">Dönemler</a><a href="#osmanli">Osmanlı Gezisi</a><a href="#neden">Neden?</a><a href="#posterler">Posterler</a><a href="#veliler">Veliler</a><a href="#destek">Destek</a></nav>
 </div></header>
 
 <main>
@@ -230,6 +241,18 @@ footer .sar{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
   <div><h3>Reklamsız ve güvenli</h3><p>Reklam, abonelik ve sohbet yok. Kişisel veri toplanmaz, internet gerekmez.</p></div>
   <div><h3>Ebeveyn Alanı</h3><p>Satın alım ve ayarlar yetişkin onayıyla açılır. İlk bölüm ücretsiz, tam oyun tek seferlik ödeme.</p></div>
   <div><h3>Zekâ da çalışır</h3><p>Yalnız tarih değil: mantık, matematik, eşleştirme ve sıralama bulmacaları her dönemde.</p></div>
+ </div>
+</section>
+
+<section class="posterler sar" id="posterler" aria-labelledby="poster-baslik">
+ <div class="etiket">Öğretmenler ve veliler için ücretsiz</div>
+ <h2 id="poster-baslik">Sınıf posterleri</h2>
+ <p>İndirin, yazdırın, sınıfa ya da çocuk odasına asın. PDF'ler A4 ve A3 kâğıda uygundur; yazdırırken "sayfaya sığdır" seçin.</p>
+ <div class="poster-izgara">
+  <figure><a href="poster/suleymaniye.pdf" aria-label="Süleymaniye posterini aç (PDF)"><img src="poster/suleymaniye.jpg" alt="Süleymaniye posteri: caminin çizimi üzerinde şerefe, ana kubbe, taç kapı, revaklı avlu ve is odası büyüteçleri" loading="lazy" width="989" height="1400"></a>
+   <figcaption><h3>Süleymaniye'yi yakından tanı</h3><p>Beş büyüteç, külliye ve üç soru.</p><a class="dugme" href="poster/suleymaniye.pdf" download="kasif-tekir-suleymaniye.pdf">PDF indir (4,9 MB)</a></figcaption></figure>
+  <figure><a href="poster/osmanli-haritasi.pdf" aria-label="Osmanlı haritası posterini aç (PDF)"><img src="poster/osmanli-haritasi.jpg" alt="Tekir'in Osmanlı Haritası posteri: 1299 Söğüt'ten 1856 Dolmabahçe'ye 8 durak" loading="lazy" width="989" height="1400"></a>
+   <figcaption><h3>Tekir'in Osmanlı Haritası</h3><p>1299'dan 1856'ya 8 durak ve yıl hesabı soruları.</p><a class="dugme" href="poster/osmanli-haritasi.pdf" download="kasif-tekir-osmanli-haritasi.pdf">PDF indir (6,4 MB)</a></figcaption></figure>
  </div>
 </section>
 
